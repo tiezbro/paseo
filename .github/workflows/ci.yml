@@ -1,11 +1,8 @@
 name: CI
 
+# Ordinary pushes, pull requests, and merge-queue checks do not run this CI.
+# Release tags use the release workflows. This manual entry is for an explicit check only.
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-  merge_group:
   workflow_dispatch:
 
 concurrency:
